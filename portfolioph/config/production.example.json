@@ -1,0 +1,5 @@
+{
+  "API_BASE_URL": "https://api.example.invalid",
+  "ENABLE_LOCAL_DEMO": false,
+  "ALLOW_LEGACY_PASSWORD_MIGRATION": true
+}

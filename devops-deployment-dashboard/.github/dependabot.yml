@@ -1,0 +1,47 @@
+version: 2
+updates:
+  - package-ecosystem: composer
+    directory: /backend
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      # Laravel and its first-party packages ship together and tend to conflict.
+      laravel:
+        patterns:
+          - laravel/*
+          - illuminate/*
+      # Test-only tooling; safe to move together.
+      tooling:
+        patterns:
+          - phpunit/*
+          - mockery/*
+          - fakerphp/*
+          - laravel/pint
+      dev-dependencies:
+        dependency-type: development
+
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      # Vite/Rollup and friends are released in lockstep and break each other.
+      build:
+        patterns:
+          - vite
+          - vitest
+          - "@vitejs/*"
+          - rollup
+          - esbuild
+      types:
+        patterns:
+          - typescript
+          - "@types/*"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

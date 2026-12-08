@@ -1,0 +1,78 @@
+name: tests
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240 # v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml, ctype, sqlite, pdo_sqlite, curl, zip, pcntl, bcmath
+          coverage: none
+      - name: Install Composer dependencies
+        run: composer install --no-interaction --prefer-dist
+      - name: Check formatting
+        run: vendor/bin/pint --test
+      - name: Static analysis
+        run: vendor/bin/phpstan analyse --memory-limit=1G
+      - name: Run PHPUnit
+        run: php artisan test
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Install npm dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Unit tests
+        run: npm test
+      - name: Typecheck and build
+        run: npm run build
+
+  scripts:
+    # The backup and restore scripts run against a real MySQL, and they fail in
+    # the one way tests must catch: silently. A dump that never happened used to
+    # be filed as a good backup, and a truncated dump used to report a
+    # successful restore.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Lint shell scripts
+        run: docker run --rm -v "$PWD:/mnt" -w /mnt koalaman/shellcheck:stable dev.sh docker/backup/*.sh docker/php/entrypoint.sh docker/integration/*.sh docker/e2e/*.sh
+      - name: Backup and restore against MySQL
+        run: ./docker/backup/test.sh
+
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: ./dev.sh test-integration
+      - run: ./dev.sh test-offsite
+
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: ./dev.sh test-e2e

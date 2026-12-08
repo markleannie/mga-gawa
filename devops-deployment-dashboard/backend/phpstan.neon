@@ -1,0 +1,14 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app
+    # Level 3 is deliberate: it catches real type errors without demanding
+    # generics/array-shape annotations across every controller. Level 5+ is
+    # aspirational, not a gate.
+    level: 3
+    tmpDir: build/phpstan
+    checkModelProperties: true
+    checkOctaneCompatibility: false
+    noEnvCallsOutsideOfConfig: false

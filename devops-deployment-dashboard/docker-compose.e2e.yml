@@ -1,0 +1,48 @@
+services:
+  app:
+    image: devops-dashboard-app:local
+    entrypoint: [/bin/sh, /fixtures/start.sh]
+    environment:
+      APP_ENV: testing
+      APP_KEY: base64:2fl+Ktvkfl+Fuz4Qp/A75G2RTiWVA/ZoIfex2nN6xqM=
+      APP_DEBUG: 'false'
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /tmp/e2e.sqlite
+      CACHE_STORE: array
+      QUEUE_CONNECTION: sync
+      SESSION_DRIVER: file
+      SERVER_DRIVER: fake
+      SANCTUM_STATEFUL_DOMAINS: nginx,localhost
+      REQUIRE_PRIVILEGED_MFA: 'false'
+    volumes:
+      - ./backend:/var/www/html
+      - ./docker/e2e:/fixtures:ro
+      - e2e_storage:/var/www/html/storage
+      - e2e_cache:/var/www/html/bootstrap/cache
+    healthcheck:
+      test: [CMD, php, -r, 'exit(@fsockopen("127.0.0.1", 9000) ? 0 : 1);']
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  nginx:
+    build:
+      context: .
+      dockerfile: docker/nginx/Dockerfile
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      app: {condition: service_healthy}
+  browser:
+    image: mcr.microsoft.com/playwright:v1.64.0-noble
+    environment:
+      PLAYWRIGHT_BASE_URL: http://nginx
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+      - e2e_node_modules:/app/node_modules
+    command: sh -c 'npm ci && npx playwright test'
+    depends_on: [nginx]
+volumes:
+  e2e_storage:
+  e2e_cache:
+  e2e_node_modules:

@@ -28,6 +28,13 @@ No contact form or server endpoint is configured. Email links open a mail client
 
 The offline-first Flutter storybook app, its bundled story content, documentation, and backend source are in [`digital-filipino-storybook/`](digital-filipino-storybook/README.md).
 
+## Other projects
+
+- [DevOps Deployment Dashboard](devops-deployment-dashboard/README.md) — self-hosted deployment dashboard with a Laravel API and React frontend.
+- [PortFolioPH mobile app](portfolioph/README.md) — offline-first Flutter portfolio builder for students.
+- [PortFolioPH admin backend](portfolioph_admin/README.md) — Laravel API and admin panel for PortFolioPH.
+- [Calculator](calculator/README.md) — small browser-based calculator built with HTML, CSS, and JavaScript.
+
 ## Interactions
 
 - Open the developer terminal with Ctrl+Shift+K or Cmd+Shift+K.

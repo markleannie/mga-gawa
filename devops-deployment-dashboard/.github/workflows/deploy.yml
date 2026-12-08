@@ -1,0 +1,70 @@
+name: deploy
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    uses: ./.github/workflows/tests.yml
+
+  deploy:
+    needs: checks
+    if: vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Require deployment secrets
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_HOST_FINGERPRINT: ${{ secrets.DEPLOY_HOST_FINGERPRINT }}
+        run: |
+          for name in DEPLOY_HOST DEPLOY_USER DEPLOY_SSH_KEY DEPLOY_PATH DEPLOY_HOST_FINGERPRINT; do
+            if [ -z "${!name}" ]; then
+              echo "Missing required secret: $name"
+              exit 1
+            fi
+          done
+      - name: Deploy tested revision
+        env:
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_HOST_FINGERPRINT: ${{ secrets.DEPLOY_HOST_FINGERPRINT }}
+          DEPLOY_REVISION: ${{ github.sha }}
+        uses: appleboy/ssh-action@7eaf76671a0d7eec5d98ee897acda4f968735a17 # v1.2.0
+        with:
+          envs: DEPLOY_PATH,DEPLOY_HOST_FINGERPRINT,DEPLOY_REVISION
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          fingerprint: ${{ secrets.DEPLOY_HOST_FINGERPRINT }}
+          command_timeout: 40m
+          script: |
+            set -eu
+            test -n "$DEPLOY_HOST_FINGERPRINT"
+            cd "$DEPLOY_PATH"
+            git fetch --prune origin
+            git checkout --detach "$DEPLOY_REVISION"
+            test "$(git rev-parse HEAD)" = "$DEPLOY_REVISION"
+            export DEPLOY_REVISION
+            ./dev.sh prod-build
+            ./dev.sh prod-up
+            for _ in $(seq 1 30); do
+              if docker compose -f docker-compose.production.yml exec -T app php artisan app:ready >/dev/null; then
+                echo "app is ready"
+                exit 0
+              fi
+              sleep 2
+            done
+            echo "readiness check failed"
+            exit 1

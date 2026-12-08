@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmer Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+  <header class="head">
+    <h1>Programmer</h1>
+    <label class="shift-field">
+      <span>SHIFT</span>
+      <input id="shift" type="number" value="1" min="0" max="512" step="1" inputmode="numeric">
+    </label>
+  </header>
+
+  <section class="display" aria-live="polite">
+    <div class="disp-row" data-row="16">
+      <span class="lbl">HEX</span><span class="val" id="out-hex">0</span>
+    </div>
+    <div class="disp-row" data-row="10">
+      <span class="lbl">DEC</span><span class="val" id="out-dec">0</span>
+    </div>
+    <div class="disp-row" data-row="8">
+      <span class="lbl">OCT</span><span class="val" id="out-oct">0</span>
+    </div>
+    <div class="disp-row" data-row="2">
+      <span class="lbl">BIN</span><span class="val" id="out-bin">0000</span>
+    </div>
+    <div class="err-badge" id="err" hidden>ERR</div>
+  </section>
+
+  <section class="bitpanel">
+    <div class="bitgrid" id="bits"></div>
+    <div class="bithint">MSB &larr; 64-bit &rarr; LSB &nbsp;&middot;&nbsp; click or drag to paint</div>
+  </section>
+
+  <section class="pad">
+
+    <div class="grp">
+      <div class="grp-lbl">Digits</div>
+      <div class="keys">
+        <button type="button" class="k digit" data-digit="0">0</button>
+        <button type="button" class="k digit" data-digit="1">1</button>
+        <button type="button" class="k digit" data-digit="2">2</button>
+        <button type="button" class="k digit" data-digit="3">3</button>
+        <button type="button" class="k digit" data-digit="4">4</button>
+        <button type="button" class="k digit" data-digit="5">5</button>
+        <button type="button" class="k digit" data-digit="6">6</button>
+        <button type="button" class="k digit" data-digit="7">7</button>
+        <button type="button" class="k digit" data-digit="8">8</button>
+        <button type="button" class="k digit" data-digit="9">9</button>
+        <button type="button" class="k digit" data-digit="A">A</button>
+        <button type="button" class="k digit" data-digit="B">B</button>
+        <button type="button" class="k digit" data-digit="C">C</button>
+        <button type="button" class="k digit" data-digit="D">D</button>
+        <button type="button" class="k digit" data-digit="E">E</button>
+        <button type="button" class="k digit" data-digit="F">F</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <div class="grp-lbl">Logic</div>
+      <div class="keys">
+        <button type="button" class="k op" data-op="AND">AND</button>
+        <button type="button" class="k op" data-op="OR">OR</button>
+        <button type="button" class="k op" data-op="XOR">XOR</button>
+        <button type="button" class="k op" data-op="NOT">NOT</button>
+        <button type="button" class="k op" data-op="NAND">NAND</button>
+        <button type="button" class="k op" data-op="NOR">NOR</button>
+        <button type="button" class="k op" data-op="XNOR">XNOR</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <div class="grp-lbl">Shift &amp; arithmetic</div>
+      <div class="keys">
+        <button type="button" class="k op" data-op="&lt;&lt;">&lt;&lt;</button>
+        <button type="button" class="k op" data-op="&gt;&gt;">&gt;&gt;</button>
+        <button type="button" class="k arith" data-op="+">+</button>
+        <button type="button" class="k arith" data-op="-">&minus;</button>
+        <button type="button" class="k arith" data-op="*">&times;</button>
+        <button type="button" class="k arith" data-op="/">&divide;</button>
+        <button type="button" class="k arith" data-op="%">MOD</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <div class="grp-lbl">Base</div>
+      <div class="keys">
+        <button type="button" class="k base" data-base-btn="16">HEX</button>
+        <button type="button" class="k base" data-base-btn="10">DEC</button>
+        <button type="button" class="k base" data-base-btn="8">OCT</button>
+        <button type="button" class="k base" data-base-btn="2">BIN</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <div class="grp-lbl">Control</div>
+      <div class="keys">
+        <button type="button" class="k util" data-act="clear">C</button>
+        <button type="button" class="k util" data-act="back">&#9003;</button>
+        <button type="button" class="k util" data-act="sign">+/&minus;</button>
+        <button type="button" class="k eq" data-act="eq">=</button>
+      </div>
+    </div>
+
+  </section>
+
+  <p class="foot">
+    Keyboard: <kbd>0-9</kbd> <kbd>A-F</kbd> <kbd>+ - * /</kbd> <kbd>&amp; | ^ ~</kbd> <kbd>Enter</kbd> = <kbd>Backspace</kbd> del <kbd>Esc</kbd> clear
+  </p>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

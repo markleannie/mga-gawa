@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-bakwit-na-bulaklak",
+  "title": "Ang Bakwit na Bulaklak",
+  "description": "Isang kuwentong folklore tungkol sa isang bulaklak na umusbong sa taglamig.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "kalikasan",
+  "language": "fil",
+  "min_age": 4,
+  "max_age": 7,
+  "reading_minutes": 4,
+  "difficulty": "madali",
+  "is_featured": false,
+  "popularity": 88,
+  "keywords": ["bulaklak", "taglamig", "namumula", "paggawa", "tiwala"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang tuyong lupain",
+      "content": "Mahabang taglamig ang dumating sa aming baryo. Nang tatlong linggo nang walang umulan. Nagtatanong ang mga tao kung saan nawala ang ulan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang isang bulaklak",
+      "content": "Sa gilid ng kalsada, may isang maliit na bulaklak na nakatayo sa tuyong lupa. Mayroon itong makapal na tangkai at maliit na dahon sa tuktok. Hindi ito karaniwang halaman."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang pagtutol",
+      "content": "\"Aba,\" sinabi ng ilang bata. \"Syang dyan at namatay na.\" Ngunit nakinig ang bulaklak. Hindi siya nagsalita, pero tuwing umiikli ang araw, lalo siyang tumutubo."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang himala",
+      "content": "Isang umaga, may puting bulaklak sa tuktok ng tangkai. Dumating ito sa gabing iyon habang natutulog ang lahat. Lumaki ito nang malaki at makapal, at may napiling lumabas ang malaking patak ng ulan sa buong baryo."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang aral",
+      "content": "Nagsimula nang umulan nang mahuli. Ngunit naalala ng mga tao ang bulaklak. Hindi kasiyahan ang aral dito: minsan, ang pinakatahimik na bagay ang siyang gumagawa ng pinakamalaking pagbabago. Nakinig sila ngayon sa mga tahimik na tinig."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bulaklak",
+      "translation": "flower",
+      "definition": "Ang bahagi ng halaman na kadalasang may kulay at mabango.",
+      "example_sentence": "May isang bulaklak sa gilid ng kalsada."
+    },
+    {
+      "word": "tangkai",
+      "translation": "stem",
+      "definition": "Ang bahagi ng halaman na nagdadala ng dahon at bulaklak.",
+      "example_sentence": "Matibay ang tangkai ng bulaklak."
+    },
+    {
+      "word": "tuyo",
+      "translation": "dry",
+      "definition": "Walong tubig o basang-basa.",
+      "example_sentence": "Tuyo ang lupa sa aming baryo."
+    },
+    {
+      "word": "himala",
+      "translation": "miracle",
+      "definition": "Ang hindi inaasahang pangyayari na labag sa karaniwan.",
+      "example_sentence": "Ang ulan ay isang himala."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Bulaklak",
+    "questions": [
+      {
+        "prompt": "Ano ang nangyari sa aming baryo?",
+        "options": [
+          "Naghanda ng pasyo",
+          "Mahabang taglamig at walang ulan",
+          "Naghati sa dalawa",
+          "Nagkaraon ng lindol"
+        ],
+        "correct_index": 1,
+        "explanation": "Mahabang taglamig ang dumating at tatlong linggo nang walang umulan."
+      },
+      {
+        "prompt": "Ano ang sinabi ng mga bata tungkol sa bulaklak?",
+        "options": [
+          "Maganda ito",
+          "Sila'y namatay na",
+          "Malaki ito",
+          "Mayaman ito"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi nilang nasa tuyong lupa na at patay na."
+      },
+      {
+        "prompt": "Ano ang aral ng kuwentong ito?",
+        "options": [
+          "Ang malalaking bagay ang makapagpapagana",
+          "Minsan ang pinakatahimik na bagay ang gumagawa ng pinakamalaking pagbabago",
+          "Kailangang maghintay ng ulan",
+          "Huwag makinig sa maliit na bagay"
+        ],
+        "correct_index": 1,
+        "explanation": "Iyan ang aral: ang tahimik na bagay ay maaaring maging sanhi ng malaking pagbabago."
+      }
+    ]
+  }
+}

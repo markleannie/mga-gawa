@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-matanda-at-ang-mahuli-na-hinupline",
+  "title": "Ang Matanda at ang Mahuli na Hinupline",
+  "description": "Isang kuwentong folklore tungkol sa paggalang sa nakatatanda.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "folklore",
+  "language": "fil",
+  "min_age": 5,
+  "max_age": 8,
+  "reading_minutes": 4,
+  "difficulty": "madali",
+  "is_featured": false,
+  "popularity": 85,
+  "keywords": ["matanda", "tanging", "pang-araw", "galang", "biyaya"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang matanda at ang tanging",
+      "content": "May isang matandang naninirahan sa tabi ng malaking bato sa gitna ng parke. Namamatay araw-araw ang isang tanging doon at nanginig ang kaniyang ulo sa lamig. Walang nagsasabi nang \"kumusta ka.\""
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang walang nagsasalita",
+      "content": "May isang batang babaeng nagngangalang si Bea na naglalakbay doon araw-araw. Nakita niyang nanginginig ang matanda. Niyakap niya ang kaniyang balikat nang mahinahon at sinabi, \"Hindi po kayo nag-iisa.\" Nagtaka ang matanda."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang usapan",
+      "content": "\"Bakit mo ako nginakaw?\" tanong ng matanda. Sumagot si Bea, \"Hindi po 'yon pagkawala. Araw-araw din kayo nag-iisa dito, pero walang nag-aalala sa inyo. Ngayon po, ako na ang mag-aalala.\""
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang tugon",
+      "content": "Nagsimula siyang umiyak ang matanda. \"Matanda na ako,\" aniya. \"Ako rin,\" sabi ni Bea. \"Pero hindi pa rin kami napupunta sa dako-brao ng matatanda, 'yung sinasabi nila. Hindi pa rin ako. Kailangan ko pa ring matuto.\" Niyakap siya ng matanda nang mahigpit."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang nagbago",
+      "content": "Mula noon, may mga batang nagtatalo sa parke na pumupunta sa matanda. Nagiging masaya siya. Naaalam ng matanda na hindi niya na kailangang maging mahina o lamang. Marami ring mag-eme ang kaniyang buhay sa pagmamahalan."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "tanging",
+      "translation": "sparrow",
+      "definition": "Maliit na ibon na karaniwang nasa mga nayon.",
+      "example_sentence": "May tanging na nakatira sa parke."
+    },
+    {
+      "word": "paggalang",
+      "translation": "respect",
+      "definition": "Ang pagpapahalaga at paggalang sa iba, lalo na sa nakatatanda.",
+      "example_sentence": "Ang paggalang sa matanda ay mahalaga."
+    },
+    {
+      "word": "pang-araw",
+      "translation": "elderly",
+      "definition": "Ang matatanda na tao.",
+      "example_sentence": "May maraming kuwento ang mga pang-araw sa aming baryo."
+    },
+    {
+      "word": "taga-buhay",
+      "translation": "lifetime",
+      "definition": "Ang buong buhay ng isang tao.",
+      "example_sentence": "Nagtipon ng maraming kuwento ang matanda sa buong taga-buhay niya."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Paggalang",
+    "questions": [
+      {
+        "prompt": "Ano ang nakita ni Bea sa matanda?",
+        "options": [
+          "Naghihintay ng tulong",
+          "Nanginginig at walang nag-aalala sa kaniya",
+          "Nag-aayos ng kanalya",
+          "Naghahanap ng pagkain"
+        ],
+        "correct_index": 1,
+        "explanation": "Nanginginig siya at walang nag-aalala sa kaniya."
+      },
+      {
+        "prompt": "Ano ang sinabi ni Bea?",
+        "options": [
+          "Bumalik ka na",
+          "Hindi po kayo nag-iisa",
+          "Walang makakapansin sa inyo",
+          "Nakakita ko kayo"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi niyang hindi siya nag-iisa."
+      },
+      {
+        "prompt": "Ano ang naging resulta?",
+        "options": [
+          "Naiwan ang matanda",
+          "Naging marami ang batang nag-aalala sa kaniya",
+          "Umalis si Bea",
+          "Naghospital ang matanda"
+        ],
+        "correct_index": 1,
+        "explanation": "Mula noon, marami nang pumupunta at naging masaya siya."
+      }
+    ]
+  }
+}

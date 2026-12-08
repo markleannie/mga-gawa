@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-himalang-lupa",
+  "title": "Ang Himalang Lupa",
+  "description": "Isang kuwentong pakikipagkapalaran tungkol sa isang batang lalaki na naghahanap ng kaniyang yaya.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "adventure",
+  "language": "fil",
+  "min_age": 7,
+  "max_age": 10,
+  "reading_minutes": 6,
+  "difficulty": "matinding",
+  "is_featured": false,
+  "popularity": 72,
+  "keywords": ["bundok", "biyahe", "pagsubok", "pangarap", "katapangan"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang mapang ibabaw",
+      "content": "May isang batang lalaking nagngangalang si Dimas. Nakatira siya sa paanan ng isang malaking bundok. Bawat umaga, tinitingnan niya ang tuktok sa itaas at nangangarap na umakyat."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang pagtutol",
+      "content": "\"Hindi mo kayang umakyat,\" sinabi ng ilang kaklase. \"Masyado taon ka pa,\" dagdag ng isa. Nakinig si Dimas at nagsimulang umiyak nang tahimik. Sa gabing iyon, nagpasya siyang subukan ang unang hakbang."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang matinding paglalakbay",
+      "content": "Umaga, noong, at gabing umaga ay naglalakbay siya sa bundok. Namatay ang kaniyang mga paanan. Nagpigil siya sa isang maliit na kuta at naisip ang mga sinabi ng kaniyang mga kaklase."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang mga yaya",
+      "content": "Sa bandang hatinggabi, may narinig siyang boses. \"Dimas,\" tawag ng isang matandang lalaki na nasa tabi ng kuta. \"Ako po ang nagtuturo sa iyo. Ngayon, alin sa isang bagay ang tunay na kapangyarihan ng tao?\" Sumagot si Dimas nang walang alinlangan, \"Ang tapang."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang tuktok",
+      "content": "Naliwanag ang araw at narating niya ang tuktok. Niyakap niya ang malaking bato sa itaas at umiyak nang masaya. Naiintindihan niya: ang kaniyang paglalakbay ay walang saysay kung wala siyang tapang na magpapatuloy."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bundok",
+      "translation": "mountain",
+      "definition": "Malaking mataas na anyo ng lupa.",
+      "example_sentence": "Umakyat sila sa bundok buong araw."
+    },
+    {
+      "word": "kuta",
+      "translation": "ledge",
+      "definition": "Maliit na patag na bahagi ng bundok.",
+      "example_sentence": "Nagpigil siya sa isang kuta."
+    },
+    {
+      "word": "kapangyarihan",
+      "translation": "power",
+      "definition": "Ang kakayahang makagawa ng isang bagay.",
+      "example_sentence": "Ang tapang ang tunay na kapangyarihan."
+    },
+    {
+      "word": "yaya",
+      "translation": "mentor",
+      "definition": "Ang nagtuturo at naggagabiya sa iba.",
+      "example_sentence": "Ang yaya ang nagdala sa kaniya sa tuktok."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Bundok",
+    "questions": [
+      {
+        "prompt": "Ano ang sinabi ng mga kaklase ni Dimas?",
+        "options": [
+          "Madaling umakyat",
+          "Hindi mo kayang umakyat",
+          "Sumama ka sa amin",
+          "Bumalik ka na"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi nilang hindi niya kayang umakyat at masyado pa siyang bata."
+      },
+      {
+        "prompt": "Ano ang sinabi ng yaya tungkol sa kapangyarihan?",
+        "options": [
+          "Ang lakas",
+          "Ang pera",
+          "Ang tapang",
+          "Ang talino"
+        ],
+        "correct_index": 2,
+        "explanation": "Sinabi nitong ang tapang ang tunay na kapangyarihan ng tao."
+      },
+      {
+        "prompt": "Ano ang natuklas ni Dimas sa tuktok?",
+        "options": [
+          "Walang saysay ang kaniyang paglalakbay",
+          "Walang saysay ang paglalakbay kung wala siyang tapang",
+          "Naisip niya ang kaniyang mga kaklase",
+          "Humati siya sa araw"
+        ],
+        "correct_index": 1,
+        "explanation": "Naiintindihan niyang kailangan niya ng tapang para magpatuloy."
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-uling-matanda",
+  "title": "Ang Uling Matanda",
+  "description": "Isang kuwentong kabutihang panlahat tungkol sa pag-aalaga sa may sakit na silid-loob.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "kabutihang-panlahat",
+  "language": "fil",
+  "min_age": 6,
+  "max_age": 9,
+  "reading_minutes": 5,
+  "difficulty": "katamtaman",
+  "is_featured": false,
+  "popularity": 75,
+  "keywords": ["sakit", "pag-aalaga", "biyahe", "pamilya", "pag-asa"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang tawag",
+      "content": "Isang hatinggabi, tumunog ang telepono sa aming bahay. Kinuha ko ito at narinig ko ang boses ng nanang ko, \"May sakit siya. Nasa ospital kami. Huwag kayong mag-alala.\" Biglang nauumhan ang aking dibdib."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang paglalakbay",
+      "content": "Sumama ako sa mga magulang ko. Sa ospital, nariyan ang nakatiring kapatid ko sa isang kama. Mukhang napagod siya. Hindi ako agad makapagsalita. Namatay ako sa katawan at namuhay sa loob."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang pagbisita",
+      "content": "Tuwing Sabado at Linggo ay pumupunta kami. Nagbabasa ako ng kuwento sa kaniya at nagtuturo ako ng laro. Sa isang araw, sinabi niya, \"Kaya mo na akong maging masaya. Huwag kang lumingon sa likod.\" Nagsimula siyang bumigay."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang pagbago",
+      "content": "Isang umaga, natuklas kami sa balita na nakabawi na siya. Niyakap namin siya nang mahigpit. Nang makita niya ang aking mukha, sinabi niya, \"Ang ganda ng laban mo. Salamat sa pagbisita.\" Naiintindihan ko ang kahulugan ng pagmamahalan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang aral",
+      "content": "Ngayon, tuwing may kaibang magkasakit, hindi ako natatakot. Alam kong hindi kaayo ang sakit, ang pagmamahalan ang tunay na gamot. At ngayon, ako naman ang pumupunta para magdala ng liwanag sa mga silid na nangangailangan nito."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "sakit",
+      "translation": "illness",
+      "definition": "Ang hindi kagalingan ng katawan o pag-iisip.",
+      "example_sentence": "May sakit siya noon."
+    },
+    {
+      "word": "pagbisita",
+      "translation": "visit",
+      "definition": "Ang pumupunta sa isang tao upang samahan siya.",
+      "example_sentence": "Ang regular na pagbisita ay nakatulong sa kaniyang paggaling."
+    },
+    {
+      "word": "liwanag",
+      "translation": "light",
+      "definition": "Ang nagpapaliwanag sa dilim.",
+      "example_sentence": "Nagdala ako ng liwanag sa kaniyang silid."
+    },
+    {
+      "word": "pag-asa",
+      "translation": "hope",
+      "definition": "Ang matinding inaasahang magandang mangyayari.",
+      "example_sentence": "Ang pag-asa ang tumulong sa paggaling niya."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Pagmamahalan",
+    "questions": [
+      {
+        "prompt": "Ano ang nangyari sa simula ng kuwentong ito?",
+        "options": [
+          "Nagpunta sila sa beach",
+          "May sakit ang kapatid ng boses",
+          "Naghanda ng pagkain",
+          "Nag-aralan sila"
+        ],
+        "correct_index": 1,
+        "explanation": "May sakit ang kapatid ng boses at nasa ospital siya."
+      },
+      {
+        "prompt": "Ano ang sinabi ng kapatid sa manonood?",
+        "options": [
+          "Huwag kang lumingon sa likod",
+          "Umalis ka na",
+          "Huwag kang bumalik",
+          "Nanginig ako"
+        ],
+        "correct_index": 0,
+        "explanation": "Sinabi niyang huwag lumingon sa likod."
+      },
+      {
+        "prompt": "Ano ang aral ng kuwentong ito?",
+        "options": [
+          "Ang sakit ang gamot",
+          "Ang pagmamahalan ang tunay na gamot",
+          "Ang pera ang kailangan",
+          "Ang paglalakbay ang sagot"
+        ],
+        "correct_index": 1,
+        "explanation": "Ang pagmamahalan at ang pagbisita ang tumulong sa paggaling niya."
+      }
+    ]
+  }
+}

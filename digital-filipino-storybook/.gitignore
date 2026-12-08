@@ -1,0 +1,34 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# JetBrains IDE
+# Only the project layout and the run configuration are shared; SDK and
+# plugin libraries are generated locally because they embed absolute paths.
+.idea/*
+!.idea/modules.xml
+!.idea/runConfigurations/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+__pycache__/
+*.jks
+*.keystore
+**/key.properties
+
+# Laravel generated dependencies and runtime data
+backend/laravel-api/vendor/
+backend/laravel-api/storage/framework/cache/**
+backend/laravel-api/storage/framework/sessions/**
+backend/laravel-api/storage/framework/views/**
+backend/laravel-api/storage/logs/**
+backend/laravel-api/bootstrap/cache/*.php
+backend/laravel-api/.env
+backend/laravel-api/.env.*

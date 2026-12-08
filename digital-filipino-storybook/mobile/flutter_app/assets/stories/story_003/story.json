@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-mahusay-na-panda",
+  "title": "Ang Mahusay na Panda",
+  "description": "Isang kuwentong gubat tungkol sa isang maliit na sawa at ang kaniyang bagong kaibigan.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "kalikasan",
+  "language": "fil",
+  "min_age": 5,
+  "max_age": 8,
+  "reading_minutes": 4,
+  "difficulty": "madali",
+  "is_featured": false,
+  "popularity": 80,
+  "keywords": ["gubat", "panda", "sawa", "kalayaan", "kalikasan"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang maliit na sawa",
+      "content": "Sa gitna ng matandang kagubatan, may isang maliit na sawang nagngangalang si Python. Nais niyang makita ang kaniyang ina at ama. Ngunit hindi niya alam kung saan sila nagpunta."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang paglalakbay",
+      "content": "Umaga at gabi siyang naglalakbay. Dumaan siya sa batis, sa lupa, at sa mga dahon. Sa isang araw, nakita niya ang malaking panda na nakaupo sa ilalim ng isang puno. Nakatigil siya at naghihintay."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang bagong kaibigan",
+      "content": "\"Magandang araw,\" bati ni Python. Ngumiti ang panda at sinabi, \"Ikaw din, kaibigan. Ako si Nana.\" Nakilala sila. Ibinahagi niya sa kaniya ang mga landas ng gubat at itinuro siyang humanap ng prutas sa mga talaan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang paggawa ng lipunan",
+      "content": "Nagsimula silang magkasama. Ang mga talaan ang naging kanilang gabay, at sa mga lindis natutunan nila kung saan dapat mag-ingat. Kilala na nila ang iba pang naninirahan sa gubat, at nagtutulungan sila sa pagtutulungan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang tahanan",
+      "content": "Isang araw, nahanap ni Python ang kaniyang magulang. Niyakap sila ng isa't isa. Nagpasalamat siya sa Nana at sinabing siya na rin ang kaniyang pamilya. Mula noon, hindi na nag-iisa ang maliit na sawa."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "kagubatan",
+      "translation": "forest",
+      "definition": "Malaking pook na puno at halaman.",
+      "example_sentence": "May maraming hayop sa kagubatan."
+    },
+    {
+      "word": "panda",
+      "translation": "matandang panda",
+      "definition": "Isang malaking hayop na umaeat ng kaway at gulay.",
+      "example_sentence": "Ang malaking panda ay naninirahan sa kagubatan."
+    },
+    {
+      "word": "talaan",
+      "translation": "marks",
+      "definition": "Mga bakas na iniwan sa lupa o sa bato upang tandaan ang daan.",
+      "example_sentence": "Naglagay si Nana ng talaan sa landas."
+    },
+    {
+      "word": "kalikasan",
+      "translation": "environment",
+      "definition": "Ang kalagayan ng kalikasan at likas na mundo.",
+      "example_sentence": "Alagaan natin ang kalikasan para sa susunod na henerasyon."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Gubat",
+    "questions": [
+      {
+        "prompt": "Sino ang natuklas ni Python?",
+        "options": [
+          "Ang kaniyang ina",
+          "Ang isang malaking panda",
+          "Ang guro",
+          "Ang buwan"
+        ],
+        "correct_index": 1,
+        "explanation": "Natuklas niya si Nana, ang malaking panda."
+      },
+      {
+        "prompt": "Ano ang itinuro ni Nana kay Python?",
+        "options": [
+          "Magtago sa kagubatan",
+          "Humanap ng prutas sa mga talaan",
+          "Magtapon ng kahoy",
+          "Bumasa"
+        ],
+        "correct_index": 1,
+        "explanation": "Itinuro niya ang mga landas at ang paghanap ng prutas sa talaan."
+      },
+      {
+        "prompt": "Ano ang natuklas ni Python sa dulo?",
+        "options": [
+          "Na nahanap niya ang kaniyang magulang",
+          "Nawala siya sa gubat",
+          "Naging lider siya",
+          "Nakita niya ang lungsod"
+        ],
+        "correct_index": 0,
+        "explanation": "Nahanap niya ang kaniyang magulang at nagpasalamat kay Nana."
+      }
+    ]
+  }
+}

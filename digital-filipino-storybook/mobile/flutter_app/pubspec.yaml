@@ -1,0 +1,92 @@
+name: digital_filipino_storybook
+description: Offline-first Filipino children's storybook app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management, routing, storage.
+  provider: ^6.1.2
+  go_router: ^14.2.7
+  shared_preferences: ^2.2.3
+
+  # Structured local persistence.
+  drift: ^2.19.0
+  sqlite3_flutter_libs: ^0.5.24
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  equatable: ^2.0.5
+  crypto: ^3.0.3
+
+  # Read-aloud narration through the on-device text-to-speech engine, so
+  # narration works offline and needs no bundled audio.
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  drift_dev: ^2.19.0
+
+  # Referenced directly by tests to point the FFI loader at the host SQLite
+  # library. Not shipped in the app build.
+  sqlite3: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  # Bundled story content packages. Everything the app renders ships here,
+  # so no screen ever needs a network request.
+  #
+  # Flutter only bundles files directly inside a listed directory, so each
+  # story package is listed explicitly. `content_test.dart` asserts this list
+  # stays in sync with the manifest.
+  assets:
+    - assets/stories/manifest.json
+    - assets/stories/story_001/
+    - assets/stories/story_002/
+    - assets/stories/story_003/
+    - assets/stories/story_004/
+    - assets/stories/story_005/
+    - assets/stories/story_006/
+    - assets/stories/story_007/
+    - assets/stories/story_008/
+    - assets/stories/story_009/
+    - assets/stories/story_010/
+    - assets/fonts/baloo2/OFL.txt
+    - assets/fonts/andika/OFL.txt
+
+  fonts:
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/baloo2/Baloo2-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/baloo2/Baloo2-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/baloo2/Baloo2-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/baloo2/Baloo2-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/baloo2/Baloo2-ExtraBold.ttf
+          weight: 800
+    - family: Andika
+      fonts:
+        - asset: assets/fonts/andika/Andika-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/andika/Andika-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/andika/Andika-Italic.ttf
+          style: italic
+          weight: 400
+        - asset: assets/fonts/andika/Andika-BoldItalic.ttf
+          style: italic
+          weight: 700

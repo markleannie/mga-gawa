@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-binuksang-hagdan",
+  "title": "Ang Binuksang Hagdan",
+  "description": "Isang kuwentong pakikipagkapalaran tungkol sa paghahanap ng nawawalang landas.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "adventure",
+  "language": "fil",
+  "min_age": 7,
+  "max_age": 10,
+  "reading_minutes": 6,
+  "difficulty": "matinding",
+  "is_featured": false,
+  "popularity": 68,
+  "keywords": ["hagdan", "landas", "misteryo", "katapangan", "paggalang"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang nawala",
+      "content": "May isang batang lalaking nagngangalang si Nolan. Nais niyang makita ang kahit anong bakuran sa kaniyang nayon. Nais niyang makita ang mga taga-ibaba at ang mga lumang gusali sa itaas ng bundok."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang tanong",
+      "content": "Niyakap siya ng kaniyang ama at sinabi, \"Ang nag-iisang landas ay madaling matapos kapag nawala ka.\" Naisip ni Nolan ng sandali, saka sinabi, \"Tatapusin ko 'to, Ama.\" Niyakap siya ng kaniyang ama nang mahigpit."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang landas",
+      "content": "Umaga, naglalakbay si Nolan sa tabi ng batis. Mayroon siyang nakikitang hagdan sa dingding ng bato. May tatlong hagdan lamang, ngunit tila dumadamating sa itaas ang kanyang mata. Ginawa niya ito ng isang beses."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang tuktok",
+      "content": "Pagkatapos ng tatlong araw, nahanap niya ang isang maliit na tuktok sa tabi ng batis. Nariyan ang isang lumang talaan ng mga taga-ibaba. \"Narito ka,\" bulong niya sa sarili. Niyakap niya ang talaan at umiyak nang masaya."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang aral",
+      "content": "Nang makarating siya sa baryo, ipinakita niya sa kaniyang ama ang talaan. Niyakap siya ng kaniyang ama at sinabi, \"Maraming naghahanap ng landas. Ngunit mahalaga ang may kasamang nakasabi sa iyo kung saan ka pupunta.\" Nagsimula na si Nolan tulungan ang iba."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bakuran",
+      "translation": "flourish",
+      "definition": "Ang lumalabas o lumilitaw na magandang tanaw.",
+      "example_sentence": "Ang bukuran ay matingin sa aming probinsiya."
+    },
+    {
+      "word": "hagdan",
+      "translation": "stairs",
+      "definition": "Mga baitang na ginagamit sa pag-angat.",
+      "example_sentence": "May hagdan sa tabi ng batis."
+    },
+    {
+      "word": "talaan",
+      "translation": "record",
+      "definition": "Ang sulat o marka bilang tanda ng isang bagay.",
+      "example_sentence": "May lumang talaan sa tabi ng batis."
+    },
+    {
+      "word": "patuloy",
+      "translation": "continue",
+      "definition": "Ang hindi pagtitigil sa ginagawa.",
+      "example_sentence": "Magpapatuloy siya sa kaniyang paglalakbay."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Hagdan",
+    "questions": [
+      {
+        "prompt": "Ano ang nais ni Nolan makita?",
+        "options": [
+          "Ang mga naglaro",
+          "Ang mga taga-ibaba at lumang gusali",
+          "Ang paaralan",
+          "Ang ospital"
+        ],
+        "correct_index": 1,
+        "explanation": "Nais niyang makita ang mga taga-ibaba at ang mga lumang gusali sa itaas ng bundok."
+      },
+      {
+        "prompt": "Ano ang sinabi ng kaniyang ama?",
+        "options": [
+          "Huwag kang pumunta",
+          "Ang nag-iisang landas ay madaling matapos kapag nawala ka",
+          "Hanapin mo ang lolo",
+          "Bumalik ka na"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi niyang madaling matapos ang landas kapag wala kang kasama."
+      },
+      {
+        "prompt": "Ano ang nahanap ni Nolan?",
+        "options": [
+          "Isang lumang talaan ng mga taga-ibaba",
+          "Isang ginto",
+          "Isang bangko",
+          "Isang lumang kotse"
+        ],
+        "correct_index": 0,
+        "explanation": "Nahanap niya ang lumang talaan ng mga taga-ibaba."
+      }
+    ]
+  }
+}

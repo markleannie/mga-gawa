@@ -22,7 +22,11 @@ Open http://localhost:3000. For a production build, run `npm run build` and then
 - Update the email and social URLs in `src/data/profile.ts`; metadata title and description are in `src/app/layout.tsx`.
 - Set `metadataBase` in `src/app/layout.tsx` after choosing a public domain.
 
-No contact form or server endpoint is configured. Email links open a mail client. The portfolio intentionally does not claim that project demos or repositories exist.
+No contact form or server endpoint is configured. Email links open a mail client. The portfolio cards do not imply demo URLs; the separate Digital Filipino Storybook source is included in this repository.
+
+## Digital Filipino Storybook
+
+The offline-first Flutter storybook app, its bundled story content, documentation, and backend source are in [`digital-filipino-storybook/`](digital-filipino-storybook/README.md).
 
 ## Interactions
 

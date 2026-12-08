@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-matalinong-pagong",
+  "title": "Ang Matalinong Pagong",
+  "description": "Isang kuwentong folklore tungkol sa katapangan at tiwala sa sarili.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihanda para sa mga batang Filipino.",
+  "category": "folklore",
+  "language": "fil",
+  "min_age": 5,
+  "max_age": 8,
+  "reading_minutes": 5,
+  "difficulty": "madali",
+  "is_featured": true,
+  "popularity": 100,
+  "keywords": ["pagong", "takbo", "tubig", "matalino", "katapangan"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang mga anak ng bundan",
+      "content": "May isang bundan sa tabi ng malaking ilog. Sa bundang ito naninirahan ang pitong anak na taga-Agnes at Lola Basyang. Araw-araw sila naglalaro sa tabi ng tubig at nagtuturo sa isa't isa ng mga laro."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang pagsubok",
+      "content": "Isang araw, nagkaroon ng sulayanin ang mga bata. Sinabi ng matandang babae sa kanilang ina na huwag nang lumapit sa ilog kapag malakas ang ulan. Nang hindi marinig ang ina, pumunta rin sila at nalalabas ang kanilang mga labanan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang biglang pagbabago",
+      "content": "Bumigay na ang ulan sa gabing iyon. Namagisingat ang tigilan ng tubig at tila naging liwanag. Nagtatanong sila ng isa't isa, \"Ano ito?\" Nang makasapit sila sa dulo, nakita nilang doon ay may maliit na hagdan."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang matalinong pagong",
+      "content": "Umaakyat ang nangunguna. May nakasulat sa tuktok ng hagdan: \"Ang matapang ang tumutulong, ang tiyaga ang tumutuloy.\" Naiintindihan nila na ang kanilang katapangan ang nagligtas sa kanila. Maririnig na lamang ang mahinang boses ng tubig na parang nagtutulungan sa kanila."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Puwede ring gawin",
+      "content": "Nang makauwi sila, sinabi ni Lola Basyang sa kanila, \"Kayang gawin ng tao ang kahit ano, basta may tapang at tiwala sa sarili. Ngunit huwag kalimutang makinig sa matanda.\" Mula noon, natutunan nila ang tapang at ang paggalang sa nakatatanda."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "pagong",
+      "translation": "turtle",
+      "definition": "Hayop na may matigas na talukab na nagpoprotekta sa katawan nito.",
+      "example_sentence": "May pagong sa tabi ng ilog."
+    },
+    {
+      "word": "tapang",
+      "translation": "bravery",
+      "definition": "Lakas ng loob sa harap ng panganib o pagsubok.",
+      "example_sentence": "Kailangan namin ang tapang upang matapos ang kuwento."
+    },
+    {
+      "word": "tigilan",
+      "translation": "stillness",
+      "definition": "Ang sandaling tahimik at walang galaw.",
+      "example_sentence": "Nagkaroon ng malalim na tigilan pagkatapos ng ulan."
+    },
+    {
+      "word": "tiwala",
+      "translation": "trust",
+      "definition": "Ang matinding paniniwala sa sarili o sa iba.",
+      "example_sentence": "Ang tiwala sa sarili ang tumulong sa kaniya."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Pagong",
+    "questions": [
+      {
+        "prompt": "Ano ang nangyari sa gabing iyon?",
+        "options": [
+          "Bumigay ang ulan at namagisingat ang tubig",
+          "Umulan ng mainit na tubig",
+          "Naghimik ang buong bundan",
+          "Nagpunta sila sa bayan"
+        ],
+        "correct_index": 0,
+        "explanation": "Sa gabing iyon bumigay ang ulan at namagisingat ang tubig."
+      },
+      {
+        "prompt": "Ano ang nakasulat sa tuktok ng hagdan?",
+        "options": [
+          "Ang malakas ang lumabas",
+          "Huwag lumapit sa ilog",
+          "Ang matapang ang tumutulong, ang tiyaga ang tumutuloy",
+          "Bumalik sa umaga"
+        ],
+        "correct_index": 2,
+        "explanation": "Iyan ang aral na natuklas nila sa hagdan."
+      },
+      {
+        "prompt": "Ano ang sinabi ni Lola Basyang sa mga bata?",
+        "options": [
+          "Wag nang maglaro",
+          "Kayang gawin ang kahit ano basta may tapang at tiwala sa sarili",
+          "Bumalik sa bundan",
+          "Huwag makinig sa matanda"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi niya ring kayang gawin ang kahit ano kung may tapang at tiwala, pero dapat pa ring makinig sa matanda."
+      }
+    ]
+  }
+}

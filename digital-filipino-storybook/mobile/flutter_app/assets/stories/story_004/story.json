@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-biyaya-ng-hinahabol",
+  "title": "Ang Biyaya ng Hinahabol",
+  "description": "Isang kuwentong tungkol sa pagiging mabuti sa kapwa, sa isang batang lalaki at ang kaniyang kapatid.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "kabutihang-panlahat",
+  "language": "fil",
+  "min_age": 6,
+  "max_age": 9,
+  "reading_minutes": 5,
+  "difficulty": "katamtaman",
+  "is_featured": false,
+  "popularity": 78,
+  "keywords": ["biyahe", "tubig", "tulong", "pagiging mabuti", "biyaya"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang tuyong linya",
+      "content": "May isang batang lalaking nagngangalang si Paolo. Naglalakbay siya papunta sa probinsiya para bumisita sa kaniyang lolo. Nakaupo siya sa hulihang upuan, nakatitig sa labas ng bintana. Hindi siya makapapaalis ng hindi bababa sa isang oras."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang tuyong ina",
+      "content": "Kinakaway ng taksi. Nagsimula siyang umiyak. Tinanong ng taksista kung bakit. Sinabi ni Paolo: \"Nahihirapan ako umiyak dahil iniisip ko na rin sila.\" Ngunit sinabi rin niya: \"Sige lang, makarating din ako.\""
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang tinig na nagpigil",
+      "content": "Nagpigil biglang ang taksi sa gitna ng daan. May isang matandang babaeng nasa gilid ng kalsada, tinitingnan ang kanilang sasakyon. May dala-dala siyang maliit na kahon. Tumulong si Paolo at binuksan ang kaniyang bag. Pumasok sila at pumundo."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang biyaya",
+      "content": "Pagkatapos ng ilang minuto, bumalik sa kanilang lugar ang taksista. Nagsimula ulit ang biyahe. \"Salamat po,\" bati ng matandang babae. \"Hindi po. Kayo po ang pasasalamatan,\" sagot ni Paolo. Napatingin sa salamin siya at natigilan. Isang biyahe, dalawang ginawa."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang lolo",
+      "content": "Nang makarating si Paolo sa probinsiya, sinalitan siya ng kaniyang lolo na mainit pa ng pagmamahal. \"Bakit umiyak ka?\" tanong ng lolo. Sinabi ni Paolo: \"Hindi po ako umiiyak sa lungkot. Iiyak ako dahil sa kasiyahan.\" Niyakap siya ng matandang lolo nang mahigpit."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "biyahe",
+      "translation": "trip",
+      "definition": "Ang paglalakbay papunta sa isang lugar.",
+      "example_sentence": "Mahaba ang biyahe papunta sa probinsiya."
+    },
+    {
+      "word": "hulihang upuan",
+      "translation": "back seat",
+      "definition": "Ang upuan sa dulo ng sasakyan.",
+      "example_sentence": "Nakaupo siya sa hulihang upuan."
+    },
+    {
+      "word": "tulong",
+      "translation": "help",
+      "definition": "Ang pagbigay ng tulong sa kapwa.",
+      "example_sentence": "Ang tulong sa kapwa ang isang magandang kalidad."
+    },
+    {
+      "word": "biyaya",
+      "translation": "mercy",
+      "definition": "Ang malawag na pagpapatawad sa kapwa.",
+      "example_sentence": "Ipinakita ni Paolo ang kaniyang biyaya sa lalaki."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Biyahe",
+    "questions": [
+      {
+        "prompt": "Bakit umiyak si Paolo sa taksi?",
+        "options": [
+          "Masakit ang kaniyang ulo",
+          "Nahihirapan siyang umiyak dahil iniisip niya ang kaniyang pamilya",
+          "Nawalan siya ng pera",
+          "Ayaw na siyang pumunta"
+        ],
+        "correct_index": 1,
+        "explanation": "Inisip niya ang kaniyang magulang at kapatid habang papunta sa probinsiya."
+      },
+      {
+        "prompt": "Ano ang ginawa ni Paolo para sa matandang babae?",
+        "options": [
+          "Bilhang siya ng taksi",
+          "Tumulong siya sa kaniya sa kalsada",
+          "Ibinigay niya ang kaniyang telepono",
+          "Nakatabi siya"
+        ],
+        "correct_index": 1,
+        "explanation": "Tumulong siya sa pagbubuo ng kahon at pumundo sila."
+      },
+      {
+        "prompt": "Ano ang sinabi ni Paolo sa dulo?",
+        "options": [
+          "Iiyak ako dahil sa kasiyahan",
+          "Aalis na ako",
+          "Malungkot ako",
+          "Hindi ako makaaalis"
+        ],
+        "correct_index": 0,
+        "explanation": "Sinabi niyang hindi siya umiiyak sa lungkot kundi sa kasiyahan."
+      }
+    ]
+  }
+}

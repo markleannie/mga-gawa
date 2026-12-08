@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-lihim-ng-himala",
+  "title": "Ang Lihim ng Himala",
+  "description": "Isang kuwentong pamilya tungkol sa pagmamahalan at pagtanggap.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihanda para sa mga batang Filipino.",
+  "category": "pamilya",
+  "language": "fil",
+  "min_age": 5,
+  "max_age": 8,
+  "reading_minutes": 5,
+  "difficulty": "madali",
+  "is_featured": true,
+  "popularity": 95,
+  "keywords": ["mama", "pamilya", "lihim", "kalusugan", "pagmamahalan"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang malaking balota",
+      "content": "May isang naninirahan sa maliit na baryo ang isang batang babaeng nagngangalang si Maya. Isang umaga, nakatira siya sa may bintana at nakita niyang may dala-dalang lalaki ang kaniyang ama. Isang malaking balota ang dala niya. Hindi naisip niya kung ano iyon noon."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang mga tanong",
+      "content": "Tuwing umiiwas ang ama, tinanong niya ang kaniyang ama: \"Papa, bakit mo pinapataba ang iyong kamay?\" Sumagot ang ama nang mahinahon: \"May ginagawa ako, anak. Basta ito ay para sa iyo.\" Hindi nagsalita si Maya, pero hindi rin siya nakalimutang tanungin kung paano."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang lihim",
+      "content": "Isang araw, narinig ni Maya ang kaniyang inang umiiyak sa kusina. Lumapit siya at sinabi, \"Hindi mo ako sasabihan kaaga?\" Ngingiti ang kaniyang ina at sinabi, \"Ang lihim ko, 'yung kaayusan mo. Kailangan mong laging maging masaya kaya't ginagawa ko ito para sa iyo.\""
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang pagmamahalan",
+      "content": "Naintindihan ni Maya. Naiintindihan niya na ang kaniyang ina ay gumagastos para sa kaniyang kalusugan. Niyakap niya ang kaniyang ina nang mahigpit at sinabi, \"Salamat, Ina. Mahal kita rin.\" Nagsimula na silang magkwento nang tungkol sa lahat."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang bagong simula",
+      "content": "Mula noon, tuwing makikita ni Maya ang kaniyang magulang ay nagsasabi siya ng salamatat, kahit simple lang. Natuklas nila na ang tunay na kalusugan ay hindi lamang sa katawan kundi sa pagmamahalan sa pamilya."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "lihim",
+      "translation": "secret",
+      "definition": "Isang bagay na itinatago sa iba.",
+      "example_sentence": "Ang lihim ng lola ay naging lihim ko na rin."
+    },
+    {
+      "word": "kaayusan",
+      "translation": "wellness",
+      "definition": "Ang kalagayan ng malusog at masaya.",
+      "example_sentence": "Ang pamilya ang nagbigay ng kaayusan kay Maya."
+    },
+    {
+      "word": "nagpapasalamat",
+      "translation": "grateful",
+      "definition": "Ang may nararamamdaman na lubos na lugod sa tulong na natanggap.",
+      "example_sentence": "Nagripon siya sa pagiging nagpapasalamat sa kaniyang ina."
+    },
+    {
+      "word": "malusog",
+      "translation": "healthy",
+      "definition": "May malakas na katawan at maayos ang kalagayan.",
+      "example_sentence": "Ang mga gulay ay tumutulong sa mga kabataan na maging malusog."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Pamilya",
+    "questions": [
+      {
+        "prompt": "Ano ang lihim ng nanay ni Maya?",
+        "options": [
+          "May itinatago siyang pera",
+          "Ginagawa niya ang lahat para sa kalusugan ni Maya",
+          "May ibang pamilya siya",
+          "Nagmamahal siya ng lihim"
+        ],
+        "correct_index": 1,
+        "explanation": "Ginagawa ng kaniyang ina ang mga bagay para maging maayos ang kalagayan ni Maya."
+      },
+      {
+        "prompt": "Ano ang naintindihan ni Maya sa dulo?",
+        "options": [
+          "Ang kalusugan ay lamang usapin ng katawan",
+          "Ang tunay na kalusugan ay nasa pagmamahalan",
+          "Ang lihim ay dapat manatili",
+          "Wala nang silbi ang pamilya"
+        ],
+        "correct_index": 1,
+        "explanation": "Natuklas niyang kasama ang pagmamahalan ang tunay na kalusugan."
+      },
+      {
+        "prompt": "Ano ang ginawa ni Maya pagkatapos ng usapin?",
+        "options": [
+          "Nagsulat ng lihim",
+          "Lumayas sa baryo",
+          "Niyakap ang kaniyang ina at nagpasalamat",
+          "Nagtanong sa paaralan"
+        ],
+        "correct_index": 2,
+        "explanation": "Niyakap niya ang kaniyang ina at sinabing mahal siya rin."
+      }
+    ]
+  }
+}

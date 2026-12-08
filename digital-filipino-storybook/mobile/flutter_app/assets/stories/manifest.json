@@ -1,0 +1,93 @@
+{
+  "review_status": "pending_human_language_review",
+  "version": 5,
+  "languages": [
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "native_name": "Filipino",
+      "is_default": true
+    }
+  ],
+  "categories": [
+    {
+      "slug": "folklore",
+      "name": "Folklore",
+      "description": "Mga kuwento mula sa aming mga ninuno at tradisyon.",
+      "emoji": "🌾"
+    },
+    {
+      "slug": "pamilya",
+      "name": "Pamilya",
+      "description": "Mga kuwento tungkol sa pamilya at pagmamahalan.",
+      "emoji": "🏡"
+    },
+    {
+      "slug": "kalikasan",
+      "name": "Kalikasan",
+      "description": "Mga kuwento tungkol sa gubat, dagat, at mga hayop.",
+      "emoji": "🌿"
+    },
+    {
+      "slug": "kabutihang-panlahat",
+      "name": "Kabutihang Panlahat",
+      "description": "Mga aral tungkol sa pagiging mabuti sa kapwa.",
+      "emoji": "💛"
+    },
+    {
+      "slug": "adventure",
+      "name": "Pakikipagkapalaran",
+      "description": "Mga kuwento ng paglalakbay at katapangan.",
+      "emoji": "🚀"
+    }
+  ],
+  "achievements": [
+    {
+      "code": "unang_kuwento",
+      "name": "Unang Kuwento",
+      "description": "Tapos na ang iyong unang kuwento.",
+      "emoji": "🌟",
+      "threshold": 1
+    },
+    {
+      "code": "tatlong_kuwento",
+      "name": "Tatlong Kuwento",
+      "description": "Tapos na ang iyong tatlong kuwento.",
+      "emoji": "📚",
+      "threshold": 3
+    },
+    {
+      "code": "limang_kuwento",
+      "name": "Limang Kuwento",
+      "description": "Tapos na ang iyong limang kuwento.",
+      "emoji": "🏅",
+      "threshold": 5
+    },
+    {
+      "code": "eksplorer",
+      "name": "Kuwento Explorer",
+      "description": "Basahin ang lahat ng sampung kuwento.",
+      "emoji": "🧭",
+      "threshold": 10
+    },
+    {
+      "code": "pambasa",
+      "name": "Mahusay na Mambabasa",
+      "description": "Sagutan ang limang quiz.",
+      "emoji": "🔥",
+      "threshold": 5
+    }
+  ],
+  "stories": [
+    "story_001",
+    "story_002",
+    "story_003",
+    "story_004",
+    "story_005",
+    "story_006",
+    "story_007",
+    "story_008",
+    "story_009",
+    "story_010"
+  ]
+}

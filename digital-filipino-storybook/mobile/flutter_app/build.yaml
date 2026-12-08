@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      drift_dev:drift_dev:
+        generate_for:
+          - lib/core/database/app_database.dart
+          - lib/core/database/daos/*.dart

@@ -1,0 +1,115 @@
+{
+  "cover": "cover.webp",
+  "illustration_role": "decorative_story_art",
+  "review_status": "pending_human_language_review",
+  "slug": "ang-kalendaryo-ni-lolo",
+  "title": "Ang Kalendaryo ni Lolo",
+  "description": "Isang kuwentong pamilya tungkol sa tradisyon at pag-aalaga sa lumang kalendaryo.",
+  "author": "Mga Kuwentong Pilipino",
+  "author_bio": "Mga kuwentong inihada para sa mga batang Filipino.",
+  "category": "pamilya",
+  "language": "fil",
+  "min_age": 6,
+  "max_age": 9,
+  "reading_minutes": 5,
+  "difficulty": "katamtaman",
+  "is_featured": false,
+  "popularity": 70,
+  "keywords": ["kalendaryo", "tradisyon", "lolo", "pasko", "pag-aalaga"],
+  "pages": [
+    {
+      "illustration": "cover.webp",
+      "page_number": 1,
+      "title": "Ang lumang kalendaryo",
+      "content": "May isang lumang kalendaryo sa bahay namin. Nakasulat sa bawat pahina ang mga larawan ng taon: kaluskas, tag-araw, ulan atbp. Sinabi ng aking lolo, \"Ito ang nagtuturo sa akin kung kailan dapat magtatanim at kailan dapat magpahinga.\""
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 2,
+      "title": "Ang nawala",
+      "content": "Isang araw, kinuha ko ang kalendaryo para kopyahin ang mga larawan. Naisip ko nang makita ko ito sa kaniyang silid. Ngunit nang makita ko siya roon, nakatitig siya sa bintana nang tahimik."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 3,
+      "title": "Ang usapan",
+      "content": "\"Bakit mo kinuha ang aking kalendaryo?\" tanong niya. Sinabi ko, \"Kasi po gusto kong matuto.\" Niyakap niya ako at sinabi, \"Kung gusto mong matuto, pakinggan mo muna ito. Ang bawat larawan ay may kahulugan.\" Pinakitan niya ako ng isang bulaklak sa aking kamay."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 4,
+      "title": "Ang aral",
+      "content": "Nagsimula kaming magtanim nang sabay-sabay. Sinabi niya sa akin na huwag kalimutang magtigil araw-araw. \"Ang kalendaryo ay para sa iyo,\" sabi niya. \"Kasi ikaw ang magpapatuloy pagkatapos ko.\" Nagsimula ko nang unawain ang kahulugan ng tradisyon."
+    },
+    {
+      "illustration": "cover.webp",
+      "page_number": 5,
+      "title": "Ang susunod",
+      "content": "Ngayon, tuwing may bagong anong itatanim, sumasabi na ako sa aking lolo. Nagsimula na akong gumawa ng sarili kong kalendaryo. Nang namatay siya, nasa kamay ko na ang lumang kalendaryo at ang bulaklak. Nagsimula na akong maging lolo para sa aking mga anak."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "kalendaryo",
+      "translation": "calendar",
+      "definition": "Ang talaan ng mga araw at buwan sa isang taon.",
+      "example_sentence": "May kalendaryo sa aming pader."
+    },
+    {
+      "word": "kaluskas",
+      "translation": "dry season",
+      "definition": "Ang panahon kung kailan tuyong lupa at maliit ang ulan.",
+      "example_sentence": "Sa kaluskas ay nag-aalam tayo kung kailan dapat magtanim."
+    },
+    {
+      "word": "tradisyon",
+      "translation": "tradition",
+      "definition": "Ang mga gawi na ipinapasa sa mga susunod na henerasyon.",
+      "example_sentence": "Ang tradisyon ay nag-iisa sa kalendaryo ni lolo."
+    },
+    {
+      "word": "anong",
+      "translation": "plant",
+      "definition": "Ang isang halaman na itinatanim sa lupa.",
+      "example_sentence": "Nagtanim kami ng anong na umaani."
+    }
+  ],
+  "quiz": {
+    "title": "Pagsubok sa Kalendaryo",
+    "questions": [
+      {
+        "prompt": "Ano ang itinuturo ng kalendaryo?",
+        "options": [
+          "Kung kailan magtatanim at kailan magpapahinga",
+          "Kung paano magmaneho",
+          "Paano magluto",
+          "Kung kailan mag-oras"
+        ],
+        "correct_index": 0,
+        "explanation": "Itinaturo nito kung kailan dapat magtatanim at magpapahinga."
+      },
+      {
+        "prompt": "Ano ang ginawa ng lolo nung kinuha mo ang kalendaryo?",
+        "options": [
+          "Nagalit siya",
+          "Pinalitan siya ng bago",
+          "Niyakap siya at pinakitan ng bulaklak",
+          "Hiniling na bumalik"
+        ],
+        "correct_index": 2,
+        "explanation": "Niyakap niya siya at pinakitan ng bulaklak."
+      },
+      {
+        "prompt": "Ano ang sinabi ng lolo tungkol sa tradisyon?",
+        "options": [
+          "Nakalimutan na ito",
+          "Ikaw ang magpapatuloy pagkatapos ko",
+          "Para lamang sa mga lolo",
+          "Walang saysay ito"
+        ],
+        "correct_index": 1,
+        "explanation": "Sinabi niyang siya ang magpapatuloy ng tradisyon."
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+export const profile = {
+  fullName: "Mark Leannie Gacutno",
+  displayName: "Mark Leannie Gacutno",
+  monogram: "MLG",
+  portrait: "/images/mark-leannie-gacutno.jpg",
+  aboutImage: "/hatdog.jpeg",
+  title: "Backend Engineer · Product Builder",
+  intro: "I build thoughtful digital products through engineering, architecture, and purposeful design.",
+  biography: "I’m an Information Technology student passionate about building practical software solutions. My interests center on backend engineering, software architecture, and transforming ideas into functional digital products.",
+  email: "markleannie.gacutno@gmail.com",
+  github: "https://github.com/markleannie",
+  linkedin: "https://www.linkedin.com/in/yourusername/",
+  facebook: "https://www.facebook.com/yourBlackHomeboiMarkie",
+  cvPath: "/documents/your-cv.pdf",
+  location: "Philippines",
+  availability: "Open to opportunities",
+} as const;

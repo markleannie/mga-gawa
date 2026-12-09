@@ -30,6 +30,7 @@ The offline-first Flutter storybook app, its bundled story content, documentatio
 
 ## Other projects
 
+- [SNAPSTUDIO](snapstudio/README.md) — Korean-inspired Flutter photobooth app for Android and iOS, with a Codemagic TestFlight workflow.
 - [DevOps Deployment Dashboard](devops-deployment-dashboard/README.md) — self-hosted deployment dashboard with a Laravel API and React frontend.
 - [PortFolioPH mobile app](portfolioph/README.md) — offline-first Flutter portfolio builder for students.
 - [PortFolioPH admin backend](portfolioph_admin/README.md) — Laravel API and admin panel for PortFolioPH.

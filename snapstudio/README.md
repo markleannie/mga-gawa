@@ -32,9 +32,9 @@ The repository-root [`codemagic.yaml`](../codemagic.yaml) defines the `snapstudi
 
 - An active Apple Developer Program membership and an app record in App Store Connect with bundle ID `com.snapstudio.snapstudio`.
 - An App Store Connect API key with App Manager access, added in Codemagic under Team integrations with the integration name `snapstudio_app_store_connect`.
-- Matching Apple Distribution signing credentials and an App Store provisioning profile available to Codemagic. Codemagic can fetch these after the App Store Connect integration is configured.
+- A Codemagic secret environment variable group named `snapstudio_ios_signing` containing `CERTIFICATE_PRIVATE_KEY`. Generate a 2048-bit RSA private key in PEM format with `ssh-keygen -t rsa -b 2048 -m PEM -f ios_distribution_private_key -q -N ""`, then add the contents of that private key file as the secret variable. Keep this key in Codemagic; do not commit it.
 
-Connect the `mga-gawa` GitHub repository in Codemagic, select or rescan the `snapstudio` project path, and start the `SNAPSTUDIO iOS TestFlight` workflow. After the build finishes and Apple processes it, add your Apple ID as a TestFlight internal tester in App Store Connect. Accept Apple's invitation on your iPhone, install the TestFlight app, then install SNAPSTUDIO from there. Apple signing credentials and API keys belong in Codemagic, never in this repository.
+The workflow uses the App Store Connect integration to fetch or create the Apple Distribution certificate and App Store provisioning profile during the build. Connect the `mga-gawa` GitHub repository in Codemagic, select or rescan the `snapstudio` project path, and start the `SNAPSTUDIO iOS TestFlight` workflow. After the build finishes and Apple processes it, add your Apple ID as a TestFlight internal tester in App Store Connect. Accept Apple's invitation on your iPhone, install the TestFlight app, then install SNAPSTUDIO from there. Apple signing credentials and API keys belong in Codemagic, never in this repository.
 
 ## Local data and permissions
 
